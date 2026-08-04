@@ -1,0 +1,16 @@
+﻿### USER
+Переделай код и сделай крутое свадебное приглашение с красивым дизайном и живыми обоями в виде сердечек
+
+### ASSISTANT
+# 💍 Свадебное приглашение с живыми обоями-сердечками
+
+Вот полный код красивого свадебного приглашения с анимированными сердечками, плавными переходами и элегантным дизайном, основанный на структуре вашего приглашения [1]:
+
+```html
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Свадебное приглашение</title>
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Cormorant+Garamond:ital,wght@0,
